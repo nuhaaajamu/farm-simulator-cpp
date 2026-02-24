@@ -1,6 +1,5 @@
-# Farm Simulation System (C++)
+# Farm Simulation 
 
-## Overview
 Object-oriented farm simulation that models animals, vegetables, and trees using inheritance and polymorphism. The system simulates seasonal progression, harvest cycles, and resource management (food and money) through dynamic object interactions.
 
 ## Key Concepts Demonstrated
